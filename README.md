@@ -1,6 +1,6 @@
 # Synq API
 
-<escape>⚠️</escape> **Work in progress — not ready to present as a finished project or use as a complete integration API.**
+⚠️ **Work in progress — not ready to present as a finished project or use as a complete integration API.**
 
 This repository is an early backend codebase for Synq. The current implementation is incomplete: `routes/toolRoutes.ts` contains an unfinished GitHub connection route, so the integration flow is not complete.
 
